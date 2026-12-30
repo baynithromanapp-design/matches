@@ -1,14 +1,15 @@
 {
   "matches": [
     {
-      "id": "yanga_vs_Azam_2026_12_30",
+      "id": "yanga_vs_azam_2026_12_30",
       "teamA": "Young Africans",
-      "teamB": "Azam Fc",
+      "teamB": "Azam FC",
       "teamALogo": "https://cdn.livesoccertv.com/tt/images/teams/tanzania/logos/young-africans.png?q=65&w=75",
       "teamBLogo": "https://cdn.livesoccertv.com/tt/images/teams/tanzania/logos/azam.png?q=65&w=75",
       "date": "2026-12-30",
       "time": "19:00",
-      "channelName": "Azam Sports 1 HD",
+      "channelName": "Azam Sport 1",
+      "channelId": "6b2f1f250e11253066120053",
       "country": "TZ",
       "league": "NBC Premier League",
       "durationMinutes": 120
