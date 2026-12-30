@@ -1,1 +1,32 @@
-
+{
+  "matches": [
+    {
+      "id": "yanga_vs_simba_2026_05_10",
+      "teamA": "Young Africans",
+      "teamB": "Simba SC",
+      "teamALogo": "https://example.com/yanga.png",
+      "teamBLogo": "https://example.com/simba.png",
+      "date": "2026-05-10",
+      "time": "19:00",
+      "channelName": "Azam Sports 1 HD",
+      "country": "TZ",
+      "league": "NBC Premier League",
+      "durationMinutes": 120
+    },
+    {
+      "id": "arsenal_vs_chelsea_temp_2026_05_10",
+      "teamA": "Arsenal",
+      "teamB": "Chelsea",
+      "teamALogo": "https://example.com/arsenal.png",
+      "teamBLogo": "https://example.com/chelsea.png",
+      "date": "2026-05-10",
+      "time": "21:30",
+      "channelName": "Match Day Live HD",
+      "channelLogo": "https://example.com/channel_logo.png",
+      "streamUrl": "https://your-cdn.com/live/match.m3u8",
+      "country": "ALL",
+      "league": "Premier League",
+      "durationMinutes": 120
+    }
+  ]
+}
