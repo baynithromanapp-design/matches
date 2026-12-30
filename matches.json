@@ -28,6 +28,20 @@
       "country": "ALL",
       "league": "Premier League",
       "durationMinutes": 120
+    },
+    {
+      "id": "Azam_vs_Far_Rabat_2027_01_09",
+      "teamA": "Azam",
+      "teamB": "Far Rabat",
+      "teamALogo": "https://cdn.livesoccertv.com/tt/images/teams/tanzania/logos/azam.png?q=65&w=75",
+      "teamBLogo": "https://cdn.livesoccertv.com/tt/images/teams/morocco/logos/far-rabat.jpg?q=65&w=75",
+      "date": "2027-01-09",
+      "time": "16:00",
+      "channelName": "Azam Sport 1",
+      "channelId": "6b2f1f250e11253066120053",
+      "country": "TZ",
+      "league": "NBC Premier League",
+      "durationMinutes": 120
     }
   ]
 }
